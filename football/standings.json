@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:11:18.680Z",
+ "updated": "2026-11-29T01:43:18.257Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-11-28T19:11:13.477Z",
-   "changed": "2026-11-28T19:11:13.477Z",
+   "checked": "2026-11-29T01:43:13.164Z",
+   "changed": "2026-11-29T01:43:13.164Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
    "latestMatch": null,
@@ -76,13 +76,13 @@
     },
     {
      "rank": 11,
-     "name": "Hull City",
-     "played": 11,
-     "points": 14
+     "name": "Aston Villa",
+     "played": 12,
+     "points": 15
     },
     {
      "rank": 12,
-     "name": "Aston Villa",
+     "name": "Hull City",
      "played": 11,
      "points": 14
     },
@@ -100,19 +100,19 @@
     },
     {
      "rank": 15,
-     "name": "Coventry City",
+     "name": "Ipswich Town",
      "played": 12,
      "points": 12
     },
     {
      "rank": 16,
-     "name": "Fulham",
-     "played": 11,
-     "points": 11
+     "name": "Coventry City",
+     "played": 12,
+     "points": 12
     },
     {
      "rank": 17,
-     "name": "Ipswich Town",
+     "name": "Fulham",
      "played": 11,
      "points": 11
     },
@@ -139,7 +139,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-11-28T19:11:14.009Z",
+   "checked": "2026-11-29T01:43:13.658Z",
    "changed": "2026-11-28T19:11:14.009Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
@@ -295,7 +295,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-11-28T19:11:14.595Z",
+   "checked": "2026-11-29T01:43:14.128Z",
    "changed": "2026-11-28T19:11:14.595Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
@@ -451,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-11-28T19:11:15.005Z",
+   "checked": "2026-11-29T01:43:14.559Z",
    "changed": "2026-11-28T19:11:15.005Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -607,8 +607,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-11-28T19:11:15.440Z",
-   "changed": "2026-11-28T19:11:15.440Z",
+   "checked": "2026-11-29T01:43:14.975Z",
+   "changed": "2026-11-29T01:43:14.975Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
    "latestMatch": null,
@@ -628,20 +628,20 @@
     },
     {
      "rank": 3,
+     "name": "Southend United",
+     "played": 20,
+     "points": 38
+    },
+    {
+     "rank": 4,
      "name": "Yeovil Town",
      "played": 19,
      "points": 35
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Carlisle United",
      "played": 20,
-     "points": 35
-    },
-    {
-     "rank": 5,
-     "name": "Southend United",
-     "played": 19,
      "points": 35
     },
     {
@@ -719,7 +719,7 @@
     {
      "rank": 18,
      "name": "Hartlepool United",
-     "played": 19,
+     "played": 20,
      "points": 22
     },
     {
@@ -763,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-11-28T19:11:15.851Z",
+   "checked": "2026-11-29T01:43:15.408Z",
    "changed": "2026-11-21T20:41:06.380Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -835,7 +835,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2026-11-28T19:11:17.533Z",
+   "checked": "2026-11-29T01:43:16.889Z",
    "changed": "2026-11-23T22:57:14.721Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
    "lastModified": "Mon, 23 Nov 2026 16:28:21 GMT",
@@ -907,7 +907,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2026-11-28T19:11:18.320Z",
+   "checked": "2026-11-29T01:43:17.906Z",
    "changed": "2026-11-23T22:57:15.414Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
    "lastModified": "Mon, 23 Nov 2026 16:28:21 GMT",
