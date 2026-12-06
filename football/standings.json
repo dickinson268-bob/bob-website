@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:45:16.498Z",
+ "updated": "2026-12-06T22:06:41.485Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-06T14:45:09.810Z",
-   "changed": "2026-12-05T22:02:52.260Z",
+   "checked": "2026-12-06T22:06:36.276Z",
+   "changed": "2026-12-06T22:06:36.277Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
    "latestMatch": null,
@@ -17,8 +17,8 @@
     {
      "rank": 1,
      "name": "Arsenal",
-     "played": 13,
-     "points": 30
+     "played": 14,
+     "points": 31
     },
     {
      "rank": 2,
@@ -71,26 +71,26 @@
     {
      "rank": 10,
      "name": "Tottenham Hotspur",
-     "played": 13,
-     "points": 19
+     "played": 14,
+     "points": 20
     },
     {
      "rank": 11,
-     "name": "Newcastle United",
-     "played": 13,
+     "name": "Aston Villa",
+     "played": 14,
      "points": 19
     },
     {
      "rank": 12,
-     "name": "Aston Villa",
+     "name": "Newcastle United",
      "played": 14,
      "points": 19
     },
     {
      "rank": 13,
      "name": "Everton",
-     "played": 13,
-     "points": 17
+     "played": 14,
+     "points": 18
     },
     {
      "rank": 14,
@@ -107,8 +107,8 @@
     {
      "rank": 16,
      "name": "Fulham",
-     "played": 13,
-     "points": 12
+     "played": 14,
+     "points": 13
     },
     {
      "rank": 17,
@@ -118,15 +118,15 @@
     },
     {
      "rank": 18,
-     "name": "Manchester United",
+     "name": "Sunderland",
      "played": 14,
-     "points": 11
+     "points": 12
     },
     {
      "rank": 19,
-     "name": "Sunderland",
-     "played": 13,
-     "points": 9
+     "name": "Manchester United",
+     "played": 14,
+     "points": 11
     },
     {
      "rank": 20,
@@ -139,7 +139,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-06T14:45:10.545Z",
+   "checked": "2026-12-06T22:06:36.782Z",
    "changed": "2026-12-06T14:45:10.545Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
@@ -295,7 +295,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-06T14:45:11.115Z",
+   "checked": "2026-12-06T22:06:37.226Z",
    "changed": "2026-12-05T22:02:53.091Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
@@ -451,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-06T14:45:11.740Z",
+   "checked": "2026-12-06T22:06:37.711Z",
    "changed": "2026-12-05T22:02:53.521Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -607,7 +607,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-06T14:45:12.216Z",
+   "checked": "2026-12-06T22:06:38.265Z",
    "changed": "2026-12-05T22:02:54.025Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
@@ -763,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-06T14:45:12.817Z",
+   "checked": "2026-12-06T22:06:38.734Z",
    "changed": "2026-12-05T22:02:54.447Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -835,7 +835,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2026-12-06T14:45:15.249Z",
+   "checked": "2026-12-06T22:06:40.381Z",
    "changed": "2026-11-23T22:57:14.721Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
    "lastModified": "Mon, 23 Nov 2026 16:28:21 GMT",
@@ -907,7 +907,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2026-12-06T14:45:16.088Z",
+   "checked": "2026-12-06T22:06:41.029Z",
    "changed": "2026-11-23T22:57:15.414Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
    "lastModified": "Mon, 23 Nov 2026 16:28:21 GMT",
