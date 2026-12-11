@@ -1,15 +1,13 @@
 {
- "updated": "2026-12-10T07:12:09.115Z",
+ "updated": "2026-12-11T02:05:59.981Z",
  "source": "mixed",
  "season": 2026,
- "failed": [
-  "sco_league_one: espn: no standings in the response | football-data.co.uk: HTTP 504"
- ],
+ "failed": [],
  "leagues": {
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-10T07:11:03.819Z",
+   "checked": "2026-12-11T02:05:54.002Z",
    "changed": "2026-12-06T22:06:36.277Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
@@ -141,7 +139,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-10T07:11:04.404Z",
+   "checked": "2026-12-11T02:05:54.523Z",
    "changed": "2026-12-10T07:11:04.404Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
@@ -297,8 +295,8 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-10T07:11:04.862Z",
-   "changed": "2026-12-05T22:02:53.091Z",
+   "checked": "2026-12-11T02:05:55.045Z",
+   "changed": "2026-12-11T02:05:55.045Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
    "latestMatch": null,
@@ -330,32 +328,32 @@
     },
     {
      "rank": 5,
+     "name": "Leicester City",
+     "played": 18,
+     "points": 29
+    },
+    {
+     "rank": 6,
      "name": "Bradford City",
      "played": 17,
      "points": 28
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Sheffield Wednesday",
-     "played": 18,
+     "played": 19,
      "points": 27
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Cambridge United",
      "played": 17,
      "points": 27
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Leyton Orient",
      "played": 16,
-     "points": 26
-    },
-    {
-     "rank": 9,
-     "name": "Leicester City",
-     "played": 17,
      "points": 26
     },
     {
@@ -453,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-10T07:11:05.320Z",
+   "checked": "2026-12-11T02:05:55.551Z",
    "changed": "2026-12-05T22:02:53.521Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -609,7 +607,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-10T07:11:05.772Z",
+   "checked": "2026-12-11T02:05:56.083Z",
    "changed": "2026-12-10T07:11:05.772Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
@@ -765,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-10T07:11:06.357Z",
+   "checked": "2026-12-11T02:05:56.594Z",
    "changed": "2026-12-05T22:02:54.447Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -837,7 +835,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2026-12-09T15:43:45.271Z",
+   "checked": "2026-12-11T02:05:58.506Z",
    "changed": "2026-12-08T05:49:22.766Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
    "lastModified": "Mon, 07 Dec 2026 23:29:00 GMT",
@@ -909,7 +907,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2026-12-10T07:12:08.752Z",
+   "checked": "2026-12-11T02:05:59.571Z",
    "changed": "2026-12-08T05:49:23.647Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
    "lastModified": "Mon, 07 Dec 2026 23:29:00 GMT",
