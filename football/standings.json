@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:12:43.388Z",
+ "updated": "2026-12-15T08:59:29.302Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-14T09:12:38.452Z",
-   "changed": "2026-12-14T09:12:38.452Z",
+   "checked": "2026-12-15T08:59:22.438Z",
+   "changed": "2026-12-15T08:59:22.439Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
    "latestMatch": null,
@@ -46,44 +46,44 @@
     },
     {
      "rank": 6,
-     "name": "Leeds United",
+     "name": "Hull City",
      "played": 15,
      "points": 24
     },
     {
      "rank": 7,
+     "name": "Leeds United",
+     "played": 15,
+     "points": 24
+    },
+    {
+     "rank": 8,
      "name": "Chelsea",
      "played": 15,
      "points": 23
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Aston Villa",
      "played": 15,
      "points": 22
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Newcastle United",
      "played": 15,
      "points": 22
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "AFC Bournemouth",
      "played": 15,
      "points": 22
     },
     {
-     "rank": 11,
-     "name": "Hull City",
-     "played": 14,
-     "points": 21
-    },
-    {
      "rank": 12,
      "name": "Tottenham Hotspur",
-     "played": 14,
+     "played": 15,
      "points": 20
     },
     {
@@ -139,7 +139,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-14T09:12:38.865Z",
+   "checked": "2026-12-15T08:59:23.196Z",
    "changed": "2026-12-13T20:28:01.689Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
@@ -295,7 +295,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-14T09:12:39.285Z",
+   "checked": "2026-12-15T08:59:23.670Z",
    "changed": "2026-12-13T03:23:12.855Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
@@ -451,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-14T09:12:39.702Z",
+   "checked": "2026-12-15T08:59:24.202Z",
    "changed": "2026-12-13T03:23:13.236Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -607,7 +607,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-14T09:12:40.126Z",
+   "checked": "2026-12-15T08:59:24.764Z",
    "changed": "2026-12-10T07:11:05.772Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
@@ -763,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-14T09:12:40.665Z",
+   "checked": "2026-12-15T08:59:25.376Z",
    "changed": "2026-12-13T03:23:14.060Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -835,71 +835,71 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2026-12-14T09:12:42.213Z",
-   "changed": "2026-12-08T05:49:22.766Z",
+   "checked": "2026-12-15T08:59:27.652Z",
+   "changed": "2026-12-15T08:59:27.652Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
-   "lastModified": "Mon, 07 Dec 2026 23:29:00 GMT",
-   "latestMatch": "2026-12-05",
+   "lastModified": "Mon, 14 Dec 2026 22:47:01 GMT",
+   "latestMatch": "2026-12-12",
    "lastFixture": null,
    "teams": [
     {
      "rank": 1,
      "name": "Ross County",
-     "played": 17,
-     "points": 47
+     "played": 18,
+     "points": 50
     },
     {
      "rank": 2,
      "name": "Hamilton",
-     "played": 17,
-     "points": 37
+     "played": 18,
+     "points": 38
     },
     {
      "rank": 3,
      "name": "East Kilbride",
-     "played": 16,
-     "points": 25
+     "played": 17,
+     "points": 28
     },
     {
      "rank": 4,
      "name": "Airdrie Utd",
-     "played": 17,
-     "points": 25
+     "played": 18,
+     "points": 28
     },
     {
      "rank": 5,
      "name": "Montrose",
-     "played": 17,
+     "played": 18,
      "points": 22
     },
     {
      "rank": 6,
      "name": "Cove Rangers",
-     "played": 16,
-     "points": 18
+     "played": 17,
+     "points": 19
     },
     {
      "rank": 7,
      "name": "East Fife",
-     "played": 17,
+     "played": 18,
      "points": 18
     },
     {
      "rank": 8,
      "name": "Peterhead",
-     "played": 17,
-     "points": 16
+     "played": 18,
+     "points": 17
     },
     {
      "rank": 9,
      "name": "Queen of Sth",
-     "played": 17,
-     "points": 14
+     "played": 18,
+     "points": 15
     },
     {
      "rank": 10,
      "name": "Alloa",
-     "played": 17,
+     "played": 18,
      "points": 13
     }
    ]
@@ -907,60 +907,60 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2026-12-14T09:12:43.025Z",
-   "changed": "2026-12-08T05:49:23.647Z",
+   "checked": "2026-12-15T08:59:28.812Z",
+   "changed": "2026-12-15T08:59:28.812Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
-   "lastModified": "Mon, 07 Dec 2026 23:29:00 GMT",
-   "latestMatch": "2026-12-05",
+   "lastModified": "Mon, 14 Dec 2026 22:47:01 GMT",
+   "latestMatch": "2026-12-12",
    "lastFixture": null,
    "teams": [
     {
      "rank": 1,
+     "name": "Clyde",
+     "played": 17,
+     "points": 37
+    },
+    {
+     "rank": 2,
      "name": "Stranraer",
      "played": 16,
      "points": 36
     },
     {
-     "rank": 2,
-     "name": "Clyde",
-     "played": 16,
-     "points": 36
-    },
-    {
      "rank": 3,
-     "name": "Elgin",
-     "played": 16,
-     "points": 24
+     "name": "Edinburgh City",
+     "played": 17,
+     "points": 26
     },
     {
      "rank": 4,
-     "name": "Kelty Hearts",
-     "played": 16,
-     "points": 24
+     "name": "Elgin",
+     "played": 17,
+     "points": 25
     },
     {
      "rank": 5,
-     "name": "Edinburgh City",
-     "played": 16,
-     "points": 23
+     "name": "Kelty Hearts",
+     "played": 17,
+     "points": 25
     },
     {
      "rank": 6,
      "name": "Spartans",
-     "played": 15,
-     "points": 18
+     "played": 16,
+     "points": 21
     },
     {
      "rank": 7,
      "name": "Stirling",
-     "played": 16,
+     "played": 17,
      "points": 18
     },
     {
      "rank": 8,
      "name": "Dumbarton",
-     "played": 15,
-     "points": 16
+     "played": 16,
+     "points": 17
     },
     {
      "rank": 9,
@@ -971,7 +971,7 @@
     {
      "rank": 10,
      "name": "Annan Athletic",
-     "played": 16,
+     "played": 17,
      "points": 13
     }
    ]
