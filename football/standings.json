@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:33:29.853Z",
+ "updated": "2026-12-24T17:58:09.493Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-24T09:33:23.139Z",
+   "checked": "2026-12-24T17:58:03.925Z",
    "changed": "2026-12-21T22:16:34.265Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
@@ -139,7 +139,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-24T09:33:23.642Z",
+   "checked": "2026-12-24T17:58:04.471Z",
    "changed": "2026-12-19T18:56:14.025Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
@@ -295,7 +295,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-24T09:33:24.629Z",
+   "checked": "2026-12-24T17:58:05.002Z",
    "changed": "2026-12-23T00:50:10.091Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
@@ -451,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-24T09:33:25.186Z",
+   "checked": "2026-12-24T17:58:05.529Z",
    "changed": "2026-12-20T14:55:03.644Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -607,7 +607,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-24T09:33:25.831Z",
+   "checked": "2026-12-24T17:58:06.018Z",
    "changed": "2026-12-20T18:56:48.501Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
@@ -763,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-24T09:33:26.315Z",
+   "checked": "2026-12-24T17:58:06.513Z",
    "changed": "2026-12-24T00:58:10.742Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -835,18 +835,18 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2026-12-24T09:33:28.318Z",
-   "changed": "2026-12-22T04:30:40.676Z",
+   "checked": "2026-12-24T17:58:08.261Z",
+   "changed": "2026-12-24T17:58:08.261Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
-   "lastModified": "Mon, 21 Dec 2026 23:18:04 GMT",
-   "latestMatch": "2026-12-19",
+   "lastModified": "Thu, 24 Dec 2026 10:51:51 GMT",
+   "latestMatch": "2026-12-23",
    "lastFixture": null,
    "teams": [
     {
      "rank": 1,
      "name": "Ross County",
-     "played": 19,
-     "points": 53
+     "played": 20,
+     "points": 54
     },
     {
      "rank": 2,
@@ -868,27 +868,27 @@
     },
     {
      "rank": 5,
+     "name": "Montrose",
+     "played": 20,
+     "points": 23
+    },
+    {
+     "rank": 6,
      "name": "Cove Rangers",
      "played": 19,
      "points": 22
     },
     {
-     "rank": 6,
-     "name": "Montrose",
-     "played": 19,
-     "points": 22
-    },
-    {
      "rank": 7,
-     "name": "Peterhead",
-     "played": 19,
-     "points": 20
+     "name": "East Fife",
+     "played": 20,
+     "points": 21
     },
     {
      "rank": 8,
-     "name": "East Fife",
+     "name": "Peterhead",
      "played": 19,
-     "points": 18
+     "points": 20
     },
     {
      "rank": 9,
@@ -899,7 +899,7 @@
     {
      "rank": 10,
      "name": "Alloa",
-     "played": 19,
+     "played": 20,
      "points": 13
     }
    ]
@@ -907,11 +907,11 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2026-12-24T09:33:29.340Z",
-   "changed": "2026-12-22T04:30:41.568Z",
+   "checked": "2026-12-24T17:58:09.102Z",
+   "changed": "2026-12-24T17:58:09.102Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
-   "lastModified": "Mon, 21 Dec 2026 23:18:04 GMT",
-   "latestMatch": "2026-12-19",
+   "lastModified": "Thu, 24 Dec 2026 10:51:51 GMT",
+   "latestMatch": "2026-12-23",
    "lastFixture": null,
    "teams": [
     {
@@ -923,13 +923,13 @@
     {
      "rank": 2,
      "name": "Stranraer",
-     "played": 17,
+     "played": 18,
      "points": 39
     },
     {
      "rank": 3,
      "name": "Elgin",
-     "played": 18,
+     "played": 19,
      "points": 26
     },
     {
@@ -958,21 +958,21 @@
     },
     {
      "rank": 8,
-     "name": "Stirling",
-     "played": 18,
-     "points": 18
+     "name": "Annan Athletic",
+     "played": 19,
+     "points": 19
     },
     {
      "rank": 9,
-     "name": "Annan Athletic",
+     "name": "Forfar",
      "played": 18,
-     "points": 16
+     "points": 19
     },
     {
      "rank": 10,
-     "name": "Forfar",
-     "played": 17,
-     "points": 16
+     "name": "Stirling",
+     "played": 18,
+     "points": 18
     }
    ]
   }
