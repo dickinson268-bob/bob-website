@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:08:11.376Z",
+ "updated": "2027-01-02T01:44:08.966Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2027-01-01T19:08:05.744Z",
-   "changed": "2026-12-31T01:26:26.560Z",
+   "checked": "2027-01-02T01:44:04.245Z",
+   "changed": "2027-01-02T01:44:04.245Z",
    "watchingSince": "2026-08-20T23:19:14.861Z",
    "lastModified": null,
    "latestMatch": null,
@@ -34,15 +34,15 @@
     },
     {
      "rank": 4,
-     "name": "Liverpool",
-     "played": 18,
+     "name": "Leeds United",
+     "played": 19,
      "points": 33
     },
     {
      "rank": 5,
-     "name": "Leeds United",
+     "name": "Liverpool",
      "played": 18,
-     "points": 30
+     "points": 33
     },
     {
      "rank": 6,
@@ -95,7 +95,7 @@
     {
      "rank": 14,
      "name": "Everton",
-     "played": 18,
+     "played": 19,
      "points": 19
     },
     {
@@ -139,8 +139,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2027-01-01T19:08:06.225Z",
-   "changed": "2027-01-01T19:08:06.225Z",
+   "checked": "2027-01-02T01:44:04.656Z",
+   "changed": "2027-01-02T01:44:04.656Z",
    "watchingSince": "2026-08-20T23:19:15.461Z",
    "lastModified": null,
    "latestMatch": null,
@@ -209,7 +209,7 @@
     {
      "rank": 11,
      "name": "Sheffield United",
-     "played": 24,
+     "played": 25,
      "points": 36
     },
     {
@@ -256,27 +256,27 @@
     },
     {
      "rank": 19,
+     "name": "Burnley",
+     "played": 25,
+     "points": 23
+    },
+    {
+     "rank": 20,
      "name": "Watford",
      "played": 25,
      "points": 22
     },
     {
-     "rank": 20,
+     "rank": 21,
      "name": "Derby County",
      "played": 25,
      "points": 22
     },
     {
-     "rank": 21,
+     "rank": 22,
      "name": "Lincoln City",
      "played": 25,
      "points": 22
-    },
-    {
-     "rank": 22,
-     "name": "Burnley",
-     "played": 24,
-     "points": 20
     },
     {
      "rank": 23,
@@ -295,7 +295,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2027-01-01T19:08:06.768Z",
+   "checked": "2027-01-02T01:44:05.076Z",
    "changed": "2027-01-01T19:08:06.768Z",
    "watchingSince": "2026-08-20T23:19:15.988Z",
    "lastModified": null,
@@ -451,7 +451,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2027-01-01T19:08:07.359Z",
+   "checked": "2027-01-02T01:44:05.487Z",
    "changed": "2027-01-01T19:08:07.359Z",
    "watchingSince": "2026-08-20T23:19:16.446Z",
    "lastModified": null,
@@ -607,7 +607,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2027-01-01T19:08:07.855Z",
+   "checked": "2027-01-02T01:44:05.919Z",
    "changed": "2026-12-30T03:51:52.793Z",
    "watchingSince": "2026-08-20T23:19:16.929Z",
    "lastModified": null,
@@ -763,7 +763,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2027-01-01T19:08:08.386Z",
+   "checked": "2027-01-02T01:44:06.355Z",
    "changed": "2026-12-26T21:07:31.149Z",
    "watchingSince": "2026-08-20T23:19:17.412Z",
    "lastModified": null,
@@ -835,7 +835,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "football-data.co.uk",
-   "checked": "2027-01-01T19:08:10.105Z",
+   "checked": "2027-01-02T01:44:07.713Z",
    "changed": "2026-12-28T23:59:29.899Z",
    "watchingSince": "2026-08-20T23:19:18.340Z",
    "lastModified": "Mon, 28 Dec 2026 23:20:56 GMT",
@@ -907,7 +907,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "football-data.co.uk",
-   "checked": "2027-01-01T19:08:10.959Z",
+   "checked": "2027-01-02T01:44:08.613Z",
    "changed": "2026-12-28T23:59:30.788Z",
    "watchingSince": "2026-08-20T23:19:19.004Z",
    "lastModified": "Mon, 28 Dec 2026 23:20:56 GMT",
